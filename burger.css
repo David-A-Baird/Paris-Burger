@@ -17,17 +17,67 @@ body {
   color: #000000;
 }
 .nav .header-nav ul {
-  list-style-type: none;
   text-decoration: none;
+  list-style-type: none;
   display: inline;
+}
+.nav .header-nav ul a {
+  text-decoration: none;
+  color: black;
 }
 
 .img-container p {
   font-size: 30px;
   color: black;
+  font-weight: bold;
   background-color: #ffffff;
   padding: 10px;
   text-align: center;
   transform: translate(50%, -150px);
   display: inline-block;
+}
+
+.top-text {
+  display: flex;
+  flex-direction: column;
+  max-width: 80%;
+  justify-content: center;
+}
+.top-text .bold-text {
+  font-size: 30px;
+  font-weight: bold;
+  display: block;
+}
+.top-text .explanation {
+  font-size: 16px;
+  display: block;
+  max-width: 600px;
+  margin-top: 10px;
+}
+
+.images-and-text {
+  display: flex;
+  display: block;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.images-and-text img {
+  width: 200px;
+  border-radius: 10px;
+  display: inline;
+}
+
+.under-text {
+  display: flex;
+  display: block;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.under-text p {
+  font-size: 16px;
+  display: inline;
 }/*# sourceMappingURL=burger.css.map */
