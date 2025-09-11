@@ -70,37 +70,49 @@ body {
             display: inline;
         }
     }
-    .images-graybacked {
-        background-color: $colora;
-        display: flex;
-    }
 
-        .topy-text {
+        .top-text-greybacked {
             display: flex;
             flex-direction: column;
+            padding-left: 12.5%;
+            padding-right: 12.5%;
+            padding-top: 25px;
+            padding-bottom: 25px;
             background-color: $colora;
             max-width: 80%;
-            transform: translateX(12.5%);
             border: 50px;
 
-            .boldy-text {
+            .bold-text-greybacked {
                 background-color: $colora;
                 font-size: 30px;
                 font-weight: bold;
                 display: block;
             }
 
-            .explanationy {
+            .explanation-greybacked {
                 background-color: $colora;
                 font-size: 20px;
                 display: block;
-                margin-top: 10px;
             }
         }
+        .images-graybacked {
+                background-color: $colora;
+                display: block;
+                display: flex;
+                justify-content: space-between;
+                padding-left: 12.5%;
+                padding-right: 12.5%;
+
+                img {
+                    width: 200px;
+                    border-radius: 10px;
+                    display: inline;
+                }
+            }
         .images {
             display: flex;
             display: block;
-            justify-content: space-around;
+            justify-content: space-between;
             flex-wrap: wrap;
             gap: 20px;
             margin-top: 20px;
