@@ -173,3 +173,89 @@ body {
         }
     }
 }
+
+.large-text {
+    transform: translateY(-8rem);
+    font-weight: bold;
+    font-size: 2rem;
+}
+.recipe-yield-a {
+    transform: translateY(-8rem);
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    flex-wrap: wrap;
+    .lesser-text {
+        font-size: 1rem;
+        color: #000000;
+    }
+}
+.recipe-yield-b {
+    transform: translateY(-8rem);
+    display: flex;
+    justify-content: space-between;
+    width: 26%;
+    flex-wrap: wrap;
+
+    .lesser-text {
+        font-size: 1rem;
+        color: #000000
+    }
+}
+.Ingredients {
+    display: flex;
+    display: inline;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 50%;
+    gap: 0.5rem;
+
+    .supplies {
+        font-size: 2rem;
+        font-weight: bold;
+        margin: 0 0 0.5rem 0;
+    }
+    .spice-mix {
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+}
+.Directions {
+    display: flex;
+    display: inline;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 50%;
+    gap: 0.5rem;
+
+    .supplies {
+        font-size: 2rem;
+        font-weight: bold;
+
+    }
+}
+.main-idea {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    size: 50%;
+
+    .borgor {
+        font-size: 3rem;
+        font-weight: bold;
+    }
+
+    .save {
+        background-color: orange;
+        width: 10rem;
+        height: 2rem;
+        border-radius: 2rem;
+    }
+
+    .quote {
+        font-size: 1.5rem;
+        color: #444444;
+        size: 50%;
+        text-align: center;
+    }
+}
